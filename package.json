@@ -9,7 +9,7 @@
     "watch": "babel src --out-dir assets --watch"
   },
   "devDependencies": {
-    "@babel/cli": "^8.1.0",
+    "@babel/cli": "^8.1.8",
     "@babel/core": "^8.1.2",
     "@babel/preset-env": "^8.0.7"
   }
